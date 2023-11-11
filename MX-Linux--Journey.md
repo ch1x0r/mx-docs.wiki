@@ -1,5 +1,7 @@
-Welcome to the mx-docs wiki!
+Welcome to the mx-docs wiki!  My  MX  Linux Journey
 
+First, make installation or simple get started.
+Then a quick start on using the system. Keep full guide  but make other smaller offerings.
 
 The main purpose of the contribution is to see if we can create an efficient workflow to update docs.
 
